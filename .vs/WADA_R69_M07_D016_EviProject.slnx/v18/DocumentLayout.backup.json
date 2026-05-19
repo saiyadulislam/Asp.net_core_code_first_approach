@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\views\\shared\\components\\activeprojects\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\views\\shared\\components\\activeprojects\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\viewcomponents\\activeprojectsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\viewcomponents\\activeprojectsviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\views\\employees\\_addnewskill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\views\\employees\\_addnewskill.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\models\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\models\\viewmodels\\employeevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|c:\\users\\saiyadul\\desktop\\avdns\\avdns\\wada_r69_m07_d016_eviproject\\eviproject\\migrations\\20260428084142_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{565022E6-94F8-B300-4C2F-BE70307F0C77}|EviProject\\EviProject.csproj|solutionrelative:eviproject\\migrations\\20260428084142_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_addNewSkill.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Views\\Employees\\_addNewSkill.cshtml",
+              "RelativeDocumentMoniker": "EviProject\\Views\\Employees\\_addNewSkill.cshtml",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Views\\Employees\\_addNewSkill.cshtml",
+              "RelativeToolTip": "EviProject\\Views\\Employees\\_addNewSkill.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-01T19:02:57.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeVM.cs",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Models\\ViewModels\\EmployeeVM.cs",
+              "RelativeDocumentMoniker": "EviProject\\Models\\ViewModels\\EmployeeVM.cs",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Models\\ViewModels\\EmployeeVM.cs",
+              "RelativeToolTip": "EviProject\\Models\\ViewModels\\EmployeeVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T19:02:46.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ActiveProjectsViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\ViewComponents\\ActiveProjectsViewComponent.cs",
+              "RelativeDocumentMoniker": "EviProject\\ViewComponents\\ActiveProjectsViewComponent.cs",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\ViewComponents\\ActiveProjectsViewComponent.cs",
+              "RelativeToolTip": "EviProject\\ViewComponents\\ActiveProjectsViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T21:18:00.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Views\\Shared\\Components\\ActiveProjects\\Default.cshtml",
+              "RelativeDocumentMoniker": "EviProject\\Views\\Shared\\Components\\ActiveProjects\\Default.cshtml",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Views\\Shared\\Components\\ActiveProjects\\Default.cshtml",
+              "RelativeToolTip": "EviProject\\Views\\Shared\\Components\\ActiveProjects\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-30T21:37:26.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260428084142_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Migrations\\20260428084142_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EviProject\\Migrations\\20260428084142_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Migrations\\20260428084142_InitialCreate.cs",
+              "RelativeToolTip": "EviProject\\Migrations\\20260428084142_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T08:41:42.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Program.cs",
+              "RelativeDocumentMoniker": "EviProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Saiyadul\\Desktop\\avdns\\avdns\\WADA_R69_M07_D016_EviProject\\EviProject\\Program.cs",
+              "RelativeToolTip": "EviProject\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T20:14:37.555Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

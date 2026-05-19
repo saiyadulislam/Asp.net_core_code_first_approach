@@ -1,0 +1,53 @@
+﻿@model IEnumerable<Employee>
+@{
+    ViewData["Title"] = "Aggregation";
+}
+
+<div class="row">
+    <div class="col-4">
+        <h2 class="display-4">Employee Info</h2>
+        <table class="table table-bordered table-striped table-sm">
+            <thead class="table-primary">
+                <tr>
+                    <th>Name</th>
+                    <th>Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@Html.DisplayFor(xx => item.EmployeeName)</td>
+                        <td>@Html.DisplayFor(xx => item.Salary)</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+    <div class="col-8">
+        <h2 class="display-4">Aggregation Test</h2>
+        <table class="table table-bordered table-striped table-sm">
+            <thead class="table-primary">
+                <tr>
+                    <th>No of Employee</th>
+                    <th>Maximum Salary</th>
+                    <th>Minimum Salary</th>
+                    <th>Total Salary</th>
+                    <th>Average Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td>@ViewBag.count</td>
+                        <td>@ViewBag.max</td>
+                        <td>@ViewBag.min</td>
+                        <td>@ViewBag.sum</td>
+                        <td>@ViewBag.avg</td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+

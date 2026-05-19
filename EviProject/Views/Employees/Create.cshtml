@@ -1,0 +1,110 @@
+﻿
+@model EmployeeVM
+@{
+    ViewData["Title"] = "Create";
+}
+
+
+<div class="row">
+    <div class="col">
+        <div id="panel"></div>
+        <form id="frmCreate" 
+            asp-action="Create" 
+            asp-controller="Employees" 
+              data-ajax-method="post" 
+              data-ajax-mode="replace" 
+              data-ajax-update="#panel" 
+              data-ajax-success="success"
+            data-ajax="true" enctype="multipart/form-data">
+            <div class="d-flex justify-content-between">
+                <div class="col-6">
+                    <h1 class="display-5">Add New Employee</h1>
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="EmployeeName"></label>
+                        <div class="col-7">
+                            <input asp-for="EmployeeName" class="form-control form-control-sm" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="EmployeeName" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="Salary"></label>
+                        <div class="col-7">
+                            <input asp-for="Salary" class="form-control form-control-sm" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="Salary" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="DateOfBirth"></label>
+                        <div class="col-7">
+                            <input asp-for="DateOfBirth" class="form-control form-control-sm" type="date" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="Phone"></label>
+                        <div class="col-7">
+                            <input asp-for="Phone" class="form-control form-control-sm" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="Phone" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="ImageFile"></label>
+                        <div class="col-7">
+                            <input asp-for="ImageFile" class="form-control form-control-sm" type="file" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="ImageFile" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <label class="col-form-label col-form-label-sm col-3" asp-for="Fresher"></label>
+                        <div class="col-7">
+                            <input asp-for="Fresher" type="checkbox" />
+                        </div>
+                        <div class="col-2">
+                            <span asp-validation-for="Fresher" class="text-danger"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+
+                        <div class="col-10 offset-3">
+                            <input type="submit" value="Save" class="btn btn-primary" />
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <h1 class="display-5">Skill List</h1>
+                    <div class="d-flex justify-content-end">
+                        <a class="btn btn-outline-primary btn-sm mb-1" id="btnPlus">+</a>
+                    </div>
+                    <div id="skillContainer">
+                        <script>
+                            LoadData()
+                        </script>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+@section Scripts{
+    <script src="~/lib/jquery-validation/dist/jquery.validate.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js"></script>
+    <script src="~/lib/ajax/dist/jquery.unobtrusive-ajax.js"></script>
+
+    <script>
+        function success(){
+            $("#frmCreate").trigger('reset')
+        }
+    </script>
+
+}
